@@ -1,43 +1,26 @@
 # evolve
 # SCALE
-- a game about ghosts with a old timey scale
+- a sim of cellular resperation
 - <img width="1119" height="598" alt="image" src="https://github.com/user-attachments/assets/61774a35-77e1-410b-b285-65a7afa6dfa2" />
 - ## how to play
 - just open demo link
 - ## demo link
--  https://microstudio.io/layerbylayer/scale/287R5UFA/
+-https://microstudio.io/layerbylayer/evolve/WYDJJSZ3/
   
-- ## how the scale works
-- you can pick up and drop items by clicking them
-- you can place items on the scale
-- diffrent items have different weights
-- the scale will show you which is item is heavier or if they are equal weight
-- if you want to weigh multiple items at once drop one item onto the other and then pick them both up
-- there is a reset button that will ungroup any item on the desk
+
 - ## how the game works
-- there is a sign that tells you what the weight of the ironbar and feather
-- you have to use the scale with the other three items to find the weight of the gold
-- you have this counter to geuss the weight of the gold
-- when you think the weight is right you click the button on the counter to lock it in
-- you also have a sanity level the more times you mess up the weight you go more insane
-- also there are ghosts
-- I also added audio cues and music
-- ## how the emf system works
-- buy the emf sensor
-- click the emf sensor in hotbar
-- click ghost
-- start the minigame!!
--
-- Next ፪፱ሃ ጎዪ̸̧͍̙͂̈́͂͗͝ዐ̴̡̧͔̱͔̟̯̬̬̫̂̅͆̊͑͒̊̋͠ͅጮ̷͉͙̠̓͐̇̓̄̂͗ ̴͎͉͈͓͈̜̾̈̈̊̈́̚ነ̴̨̛̭̮͈͔͕̥̯͓̼̯̲̺̻͙̱̍͛̄̉̓̓̑̃̀͘̕ⶴ̸̢̥̗̤͎̣͈͖̣̥̩͈̮̺̓̀͗̏͐́̑͋͌ፕቹጮ ቹ̴̱͈̜̹̣̗̾̾̂̒̈́͂ͅጮ̷̨̢̡̣̰̯̱̣̻͉̄͂̄̔̆̾̀̍̂ ̸̢̼̻̰̣͚̌̇̀̽͛̽̉̎̿͠ቻዪዐጮ ነⶴዐየ፪̷̛̮̑̈̓͛̓͊̓̒̊፱̶̨͕͓̓̈́̍̅̒̍̅͠͝ዐ̴̡̰̦̹͈͓̝̃͊͒̎̃͊͐͑̈́̒͝የ̷̡̘̠͓̦̼̜̲͙͙̫̲͙͚̿
-- 
-- ### the four items so far are:
-- feather
-- rock
-- iron bar
-- gold bar
+you can turn the cell with left and right key and you go forward with the up key
+you have to go towards oxygen(red particles) and glucose(white particles) to consume them once you have them 1 oxygen and 1 glucose turn 1 co2 and energy (water is omitted) you then have to release the co2 by opening the cell membrane using the down key
+
+- ### shop
+- to buy items in the shop you simply click the upgrades button and then they required material are used from your cell (currently all upgrades just take energy)
+- the two items are
+- 1 flagelum it lets you move faster at a hi]k,8gher energy cost
+- 2 fat(its actually a food vacuole) it lets you store extra eneergy
+
 - ## how and why I made this(tech stack)
 - I made this in the microstudio game engine it is used for making simple pixel web based games
-- I made this because I am trying to learn how to code and this is good practise and fun
+- I made this because I am learning about cells and life ect in bio 11
 
 
 
