@@ -1,6 +1,6 @@
 # evolve
 - a sim of cellular resperation
-- <img width="1119" height="598" alt="image" src="https://github.com/user-attachments/assets/61774a35-77e1-410b-b285-65a7afa6dfa2" />
+- <img width="1026" height="532" alt="Screenshot 2026-12-01 11 59 07 AM" src="https://github.com/user-attachments/assets/5e4cb83d-9d5a-477f-ade8-026c51788456" />
 - ## how to play
 - just open demo link
 - ## demo link
